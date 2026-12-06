@@ -24,8 +24,8 @@
   <a href="https://pingmypoo.github.io/boss-tracker.html" target="_blank">
     <img src="https://img.shields.io/badge/%F0%9F%94%A5_Web_App-Boss_Tracker-06b6d4?style=for-the-badge&labelColor=0f172a" alt="Boss Tracker" />
   </a>
-  <a href="mailto:ping.my3@gmail.com">
-    <img src="https://img.shields.io/badge/%E2%9C%89%EF%B8%8F_Email-ping.my3%40gmail.com-3b82f6?style=for-the-badge&labelColor=0f172a" alt="Email" />
+  <a href="mailto:Chatmongkhon.kan@gmail.com">
+    <img src="https://img.shields.io/badge/%E2%9C%89%EF%B8%8F_Email-Chatmongkhon.kan%40gmail.com-3b82f6?style=for-the-badge&labelColor=0f172a" alt="Email" />
   </a>
   <img src="https://komarev.com/ghpvc/?username=pingmypoo&label=Profile%20Views&color=10b981&style=for-the-badge" alt="Profile Views" />
 </p>
@@ -150,8 +150,8 @@ location: "📍 Udon Thani / Bangkok, Thailand"
   <a href="https://pingmypoo.github.io/Resume_Chatmongkol_Khan_EN.pdf" target="_blank">
     <img src="https://img.shields.io/badge/Resume_(EN)-Download_PDF-0284c7?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" />
   </a>
-  <a href="mailto:ping.my3@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-ping.my3%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+  <a href="mailto:Chatmongkhon.kan@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-Chatmongkhon.kan%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
   <a href="https://github.com/pingmypoo" target="_blank">
     <img src="https://img.shields.io/badge/GitHub-pingmypoo-181717?style=for-the-badge&logo=github&logoColor=white" />
