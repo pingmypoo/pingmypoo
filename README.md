@@ -15,6 +15,12 @@
   <a href="https://pingmypoo.github.io" target="_blank">
     <img src="https://img.shields.io/badge/%F0%9F%8C%90_Portfolio_Website-pingmypoo.github.io-10b981?style=for-the-badge&labelColor=0f172a" alt="Portfolio Website" />
   </a>
+  <a href="https://pingmypoo.github.io/Resume_Chatmongkol_Khan_TH.pdf" target="_blank">
+    <img src="https://img.shields.io/badge/%F0%9F%93%84_Resume_(TH)-Download_PDF-0f766e?style=for-the-badge&labelColor=0f172a" alt="Download Resume (Thai)" />
+  </a>
+  <a href="https://pingmypoo.github.io/Resume_Chatmongkol_Khan_EN.pdf" target="_blank">
+    <img src="https://img.shields.io/badge/%F0%9F%93%84_Resume_(EN)-Download_PDF-0284c7?style=for-the-badge&labelColor=0f172a" alt="Download Resume (English)" />
+  </a>
   <a href="https://pingmypoo.github.io/boss-tracker.html" target="_blank">
     <img src="https://img.shields.io/badge/%F0%9F%94%A5_Web_App-Boss_Tracker-06b6d4?style=for-the-badge&labelColor=0f172a" alt="Boss Tracker" />
   </a>
@@ -137,6 +143,12 @@ location: "📍 Udon Thani / Bangkok, Thailand"
 <p align="center">
   <a href="https://pingmypoo.github.io" target="_blank">
     <img src="https://img.shields.io/badge/Portfolio-pingmypoo.github.io-10b981?style=for-the-badge&logo=google-chrome&logoColor=white" />
+  </a>
+  <a href="https://pingmypoo.github.io/Resume_Chatmongkol_Khan_TH.pdf" target="_blank">
+    <img src="https://img.shields.io/badge/Resume_(TH)-Download_PDF-0f766e?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" />
+  </a>
+  <a href="https://pingmypoo.github.io/Resume_Chatmongkol_Khan_EN.pdf" target="_blank">
+    <img src="https://img.shields.io/badge/Resume_(EN)-Download_PDF-0284c7?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" />
   </a>
   <a href="mailto:ping.my3@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-ping.my3%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
