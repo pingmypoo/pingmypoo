@@ -1,11 +1,11 @@
 <div align="center">
 
 <!-- Animated Wave Header Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:10b981,100:06b6d4&height=200&section=header&text=Chatmongkol%20Khan&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Information%20Technology%20%E2%80%A2%20Full-Stack%20Web%20Dev%20%E2%80%A2%20AI%20%26%20Automation&descAlignY=58&descSize=17" width="100%" alt="Header Banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:10b981,100:06b6d4&height=200&section=header&text=Chatmongkhon%20Kan&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Information%20Technology%20%E2%80%A2%20Full-Stack%20Web%20Dev%20%E2%80%A2%20AI%20%26%20Automation&descAlignY=58&descSize=17" width="100%" alt="Header Banner" />
 
 <!-- Typing SVG Animation -->
 <a href="https://pingmypoo.github.io">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1000&color=10B981&center=true&vCenter=true&width=780&lines=Hi+there+%F0%9F%91%8B+I'm+Chatmongkol+Khan+(Pingping)+%7C+%E0%B8%89%E0%B8%B1%E0%B8%95%E0%B8%A3%E0%B8%A1%E0%B8%87%E0%B8%84%E0%B8%A5+%E0%B8%84%E0%B8%B2%E0%B8%99;B.Sc.+in+Information+Technology+%40+UDRU+%F0%9F%8E%93;Full-Stack+Web+Development+%E2%80%A2+Desktop+Automation+%E2%80%A2+Machine+Learning;Aspiring+Software+Engineer+%26+Data+Scientist+%F0%9F%9A%80" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1000&color=10B981&center=true&vCenter=true&width=780&lines=Hi+there+%F0%9F%91%8B+I'm+Chatmongkhon+Kan+(Pingping)+%7C+%E0%B8%89%E0%B8%B1%E0%B8%95%E0%B8%A3%E0%B8%A1%E0%B8%87%E0%B8%84%E0%B8%A5+%E0%B8%84%E0%B8%B2%E0%B8%99;B.Sc.+in+Information+Technology+%40+UDRU+%F0%9F%8E%93;Full-Stack+Web+Development+%E2%80%A2+Desktop+Automation+%E2%80%A2+Machine+Learning;Aspiring+Software+Engineer+%26+Data+Scientist+%F0%9F%9A%80" alt="Typing SVG" />
 </a>
 
 <br/>
@@ -15,10 +15,10 @@
   <a href="https://pingmypoo.github.io" target="_blank">
     <img src="https://img.shields.io/badge/%F0%9F%8C%90_Portfolio_Website-pingmypoo.github.io-10b981?style=for-the-badge&labelColor=0f172a" alt="Portfolio Website" />
   </a>
-  <a href="https://pingmypoo.github.io/Resume_Chatmongkol_Khan_TH.pdf" target="_blank">
+  <a href="https://pingmypoo.github.io/Resume_Chatmongkhon_Kan_TH.pdf" target="_blank">
     <img src="https://img.shields.io/badge/%F0%9F%93%84_Resume_(TH)-Download_PDF-0f766e?style=for-the-badge&labelColor=0f172a" alt="Download Resume (Thai)" />
   </a>
-  <a href="https://pingmypoo.github.io/Resume_Chatmongkol_Khan_EN.pdf" target="_blank">
+  <a href="https://pingmypoo.github.io/Resume_Chatmongkhon_Kan_EN.pdf" target="_blank">
     <img src="https://img.shields.io/badge/%F0%9F%93%84_Resume_(EN)-Download_PDF-0284c7?style=for-the-badge&labelColor=0f172a" alt="Download Resume (English)" />
   </a>
   <a href="https://pingmypoo.github.io/boss-tracker.html" target="_blank">
@@ -37,7 +37,7 @@
 ### 👨‍💻 About Me
 
 ```yaml
-name: "Chatmongkol Khan (ฉัตรมงคล คาน)"
+name: "Chatmongkhon Kan (ฉัตรมงคล คาน)"
 education: "B.Sc. in Information Technology — Udon Thani Rajabhat University (UDRU)"
 status: "🟢 Open to Internship — Software Development & AI Engineering"
 focus_areas:
@@ -144,10 +144,10 @@ location: "📍 Udon Thani / Bangkok, Thailand"
   <a href="https://pingmypoo.github.io" target="_blank">
     <img src="https://img.shields.io/badge/Portfolio-pingmypoo.github.io-10b981?style=for-the-badge&logo=google-chrome&logoColor=white" />
   </a>
-  <a href="https://pingmypoo.github.io/Resume_Chatmongkol_Khan_TH.pdf" target="_blank">
+  <a href="https://pingmypoo.github.io/Resume_Chatmongkhon_Kan_TH.pdf" target="_blank">
     <img src="https://img.shields.io/badge/Resume_(TH)-Download_PDF-0f766e?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" />
   </a>
-  <a href="https://pingmypoo.github.io/Resume_Chatmongkol_Khan_EN.pdf" target="_blank">
+  <a href="https://pingmypoo.github.io/Resume_Chatmongkhon_Kan_EN.pdf" target="_blank">
     <img src="https://img.shields.io/badge/Resume_(EN)-Download_PDF-0284c7?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" />
   </a>
   <a href="mailto:Chatmongkhon.kan@gmail.com">
