@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Animated Wave Header Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:10b981,100:06b6d4&height=200&section=header&text=Chatmongkhon%20Kan&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=3rd-Year%20Information%20Technology%20Student%20%E2%80%A2%20Web%20%26amp%3B%20Desktop%20Apps%20%E2%80%A2%20Automation%20%E2%80%A2%20AI&descAlignY=58&descSize=16" width="100%" alt="Header Banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:10b981,100:06b6d4&height=200&section=header&text=Chatmongkhon%20Kan&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=3rd-Year%20Information%20Technology%20Student%20%E2%80%A2%20Web%20%26%20Desktop%20Apps%20%E2%80%A2%20Automation%20%E2%80%A2%20AI&descAlignY=58&descSize=16" width="100%" alt="Header Banner" />
 
 <!-- Typing SVG Animation -->
 <a href="https://pingmypoo.github.io">
@@ -20,6 +20,9 @@
   </a>
   <a href="https://pingmypoo.github.io/Resume_Chatmongkhon_Kan_EN.pdf" target="_blank">
     <img src="https://img.shields.io/badge/%F0%9F%93%84_Resume_(EN)-Download_PDF-0284c7?style=for-the-badge&labelColor=0f172a" alt="Download Resume (English)" />
+  </a>
+  <a href="https://pingmypoo.github.io/cert_udru_et_b2.jpg" target="_blank">
+    <img src="https://img.shields.io/badge/%F0%9F%93%9C_English_Cert-B2_Upper--Intermediate-8b5cf6?style=for-the-badge&labelColor=0f172a" alt="B2 Upper-Intermediate English Certificate" />
   </a>
   <a href="mailto:Chatmongkhon.kan@gmail.com">
     <img src="https://img.shields.io/badge/%E2%9C%89%EF%B8%8F_Email-Chatmongkhon.kan%40gmail.com-3b82f6?style=for-the-badge&labelColor=0f172a" alt="Email" />
@@ -44,6 +47,7 @@ focus_areas:
   - "💻 Full-Stack Web Applications (PHP MVC, MySQL, JavaScript, HTML5)"
   - "🤖 Machine Learning & Data Analysis (Python, scikit-learn, pandas, NumPy)"
 highlights:
+  - "📜 B2 Upper-Intermediate English Certificate (UDRU-ET, Oct 2026)"
   - "🏆 UDRU Hackathon 2025 Participant"
   - "🧠 Artificial Intelligence Workshop Participant"
   - "🎖️ ROTC Sergeant (3 Years Completed)"
