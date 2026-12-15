@@ -92,10 +92,10 @@ highlights:
 
 | Project | Category | Tech Stack | Link |
 | :--- | :--- | :--- | :---: |
-| 🖥️ **Automated Screen Detection & Alert System** | Desktop Automation & GUI | `AutoHotkey v2` `FindText` `GDI+` `PowerShell` `Discord Webhook` | `Desktop App` |
-| 🏢 **RP Apartment Management System** | Windows Desktop App & DB | `C# (.NET WinForms)` `SQL Server (T-SQL)` `ADO.NET` `ER Diagram` | [📂 Source](https://github.com/pingmypoo/Projectmonday-morningC-) |
+| 🖥️ **Automated Screen Detection & Alert System** | Desktop Automation & GUI | `AutoHotkey v2` `FindText` `GDI+` `PowerShell` `Discord Webhook` | [📂 Source](https://github.com/pingmypoo/Automated-Screen-Detection-Alert-System) |
+| 🏢 **RP Apartment Management System** | Windows Desktop App & DB | `C# (.NET WinForms)` `SQL Server (T-SQL)` `ADO.NET` `ER Diagram` | [📂 Source](https://github.com/pingmypoo/RP-Apartment-Management-System) |
 | 👗 **Costume Rental Management System** | Full-Stack Web & SA | `PHP` `MySQL` `JavaScript` `XAMPP` `ER / DFD` | [📂 Source](https://github.com/pingmypoo/pingmypoo.github.io/tree/main/Costume_rental) |
-| 🏫 **Meeting & Classroom Room Booking System** | Full-Stack PHP MVC | `PHP (MVC)` `MySQL` `HTML5` `JavaScript` | `Web App` |
+| 🏫 **Meeting & Classroom Room Booking System** | Full-Stack PHP MVC | `PHP (MVC)` `MySQL` `HTML5` `JavaScript` | [📂 Source](https://github.com/pingmypoo/Room-Booking-Project) |
 | 📊 **ML Classifier Benchmark & Dashboard** | Machine Learning & Data | `Python` `scikit-learn` `pandas` `NumPy` `HTML` | `5-Fold CV` |
 
 ---
