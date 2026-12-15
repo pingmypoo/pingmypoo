@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Animated Wave Header Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:10b981,100:06b6d4&height=200&section=header&text=Chatmongkhon%20Kan&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=3rd-Year%20Information%20Technology%20Student%20%E2%80%A2%20Web%20%26%20Desktop%20Apps%20%E2%80%A2%20Automation%20%E2%80%A2%20AI&descAlignY=58&descSize=16" width="100%" alt="Header Banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:10b981,100:06b6d4&height=200&section=header&text=Chatmongkhon%20Kan&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=3rd-Year%20Information%20Technology%20Student%20%E2%80%A2%20Web%20%26amp%3B%20Desktop%20Apps%20%E2%80%A2%20Automation%20%E2%80%A2%20AI&descAlignY=58&descSize=16" width="100%" alt="Header Banner" />
 
 <!-- Typing SVG Animation -->
 <a href="https://pingmypoo.github.io">
