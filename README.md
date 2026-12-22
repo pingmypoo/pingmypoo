@@ -1,11 +1,11 @@
 <div align="center">
 
 <!-- Animated Wave Header Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:10b981,100:06b6d4&height=200&section=header&text=Chatmongkhon%20Kan&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=3rd-Year%20Information%20Technology%20Student%20%E2%80%A2%20Web%20%26amp%3B%20Desktop%20Apps%20%E2%80%A2%20Automation%20%E2%80%A2%20AI&descAlignY=58&descSize=16" width="100%" alt="Header Banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:10b981,100:06b6d4&height=200&section=header&text=Chatmongkhon%20Kan&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=3rd-Year%20Information%20Technology%20Student%20%E2%80%A2%20Web%20%26%20Desktop%20Apps%20%E2%80%A2%20Automation%20%E2%80%A2%20AI&descAlignY=58&descSize=16" width="100%" alt="Header Banner" />
 
 <!-- Typing SVG Animation -->
 <a href="https://pingmypoo.github.io">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1000&color=10B981&center=true&vCenter=true&width=780&lines=Hi+there+%F0%9F%91%8B+I'm+Chatmongkhon+Kan+%7C+%E0%B8%89%E0%B8%B1%E0%B8%95%E0%B8%A3%E0%B8%A1%E0%B8%87%E0%B8%84%E0%B8%A5+%E0%B8%84%E0%B8%B2%E0%B8%99;3rd-Year+Information+Technology+Undergraduate+%40+UDRU+%F0%9F%8E%93;Desktop+Automation+%E2%80%A2+Web+%26+Desktop+Apps+%E2%80%A2+Machine+Learning;Open+to+Internship+(April+1+%E2%80%93+June+11%2C+2027)+%F0%9F%9A%80" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1000&color=10B981&center=true&vCenter=true&width=780&lines=Hi+there+%F0%9F%91%8B+I'm+Chatmongkhon+Kan+(Pingping)+%7C+%E0%B8%89%E0%B8%B1%E0%B8%95%E0%B8%A3%E0%B8%A1%E0%B8%87%E0%B8%84%E0%B8%A5+%E0%B8%84%E0%B8%B2%E0%B8%99;3rd-Year+Information+Technology+Student+%40+UDRU+%F0%9F%8E%93;Desktop+Automation+%E2%80%A2+Web+%26+Desktop+Apps+%E2%80%A2+Machine+Learning;Open+to+Internship+(April+1+%E2%80%93+June+11%2C+2027)+%F0%9F%9A%80" alt="Typing SVG" />
 </a>
 
 <br/>
@@ -36,30 +36,21 @@
 
 ### 👨‍💻 About Me
 
-> **นักศึกษาชั้นปีที่ 3 สาขาวิชาเทคโนโลยีสารสนเทศ มหาวิทยาลัยราชภัฏอุดรธานี** มีความสนใจและประสบการณ์ลงมือพัฒนาโปรเจกต์ไอทีหลากหลายด้าน ทั้งระบบ **Desktop Automation**, **แอปพลิเคชันเดสก์ท็อป**, **Full-Stack Web Application**, **การออกแบบฐานข้อมูลเชิงสัมพันธ์** และ **Machine Learning** พร้อมเรียนรู้เทคโนโลยีใหม่และทำงานร่วมกับทีมได้อย่างเต็มที่
->
-> *Third-year Information Technology undergraduate at Udon Thani Rajabhat University with hands-on experience across Desktop Automation, Windows Desktop Applications, Full-Stack Web Development, Relational Database Design, and Machine Learning. Eager to apply IT skills in real-world environments, learn rapidly, and contribute effectively within a team.*
-
 ```yaml
-name: "Chatmongkhon Kan (นายฉัตรมงคล คาน)"
+name: "Chatmongkhon Kan (ฉัตรมงคล คาน)"
 role: "3rd-Year Information Technology Undergraduate (นักศึกษาชั้นปีที่ 3 สาขาเทคโนโลยีสารสนเทศ)"
-education: "B.Sc. in Information Technology — Udon Thani Rajabhat University (UDRU) | Year 3 (2024 – Expected 2028)"
-internship_period: "🟢 April 1 – June 11, 2027 (1 เมษายน – 11 มิถุนายน 2570)"
+education: "B.Sc. in Information Technology — Udon Thani Rajabhat University (UDRU) | Year 3"
+internship_period: "🟢 April 1 – June 11, 2027"
 focus_areas:
-  - "⚡ Desktop Automation (AutoHotkey v2, FindText, GDI+, PowerShell)"
-  - "🖥️ Windows Desktop Applications (C# .NET WinForms, ADO.NET)"
-  - "💻 Full-Stack Web Development (PHP MVC, JavaScript, HTML5)"
-  - "🗄️ Relational Database Design (SQL Server, MySQL, ER Diagram, DFD)"
-  - "🤖 Machine Learning & Data Science (Python, scikit-learn, pandas, NumPy)"
-languages:
-  - "🇹🇭 Thai: Native"
-  - "🇬🇧 English: B2 Upper-Intermediate (UDRU-ET Certified)"
-  - "🇨🇳 Chinese: Basic Conversational"
+  - "⚡ Desktop & Workflow Automation (AutoHotkey v2, FindText, GDI+, PowerShell)"
+  - "🖥️ Windows Desktop Apps & Databases (C# .NET WinForms, SQL Server, ADO.NET)"
+  - "💻 Full-Stack Web Applications (PHP MVC, MySQL, JavaScript, HTML5)"
+  - "🤖 Machine Learning & Data Analysis (Python, scikit-learn, pandas, NumPy)"
 highlights:
-  - "📜 UDRU-ET Certificate — B2 Upper-Intermediate English (Oct 2026)"
+  - "📜 B2 Upper-Intermediate English Certificate (UDRU-ET, Oct 2026)"
   - "🏆 UDRU Hackathon 2025 Participant"
   - "🧠 Artificial Intelligence Workshop Participant"
-  - "🎖️ ROTC Sergeant (3-Year Program Completed)"
+  - "🎖️ ROTC Sergeant (3 Years Completed)"
 ```
 
 ---
@@ -109,7 +100,7 @@ highlights:
 | 🏢 **RP Apartment Management System** | Windows Desktop App & DB | `C# (.NET WinForms)` `SQL Server (T-SQL)` `ADO.NET` `ER Diagram` | [📂 Source](https://github.com/pingmypoo/RP-Apartment-Management-System) |
 | 👗 **Costume Rental Management System** | Full-Stack Web & SA | `PHP` `MySQL` `JavaScript` `XAMPP` `ER / DFD` | [📂 Source](https://github.com/pingmypoo/Costume-Rental-Management-System) |
 | 🏫 **Meeting & Classroom Room Booking System** | Full-Stack PHP MVC | `PHP (MVC)` `MySQL` `HTML5` `JavaScript` | [📂 Source](https://github.com/pingmypoo/Room-Booking-Project) |
-| 📊 **ML Classifier Benchmark & Dashboard** | Machine Learning & Data | `Python` `scikit-learn` `pandas` `NumPy` `HTML` | `5-Fold CV` |
+| 📊 **ML Classifier Benchmark & Dashboard** | Machine Learning & Data (8 Labs) | `Python` `scikit-learn` `pandas` `NumPy` `ANN / K-Means` `HTML` | [📂 Source](https://github.com/pingmypoo/ML-Classifier-Benchmark-Dashboard) |
 
 ---
 
